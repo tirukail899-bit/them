@@ -1,0 +1,39 @@
+@import url("https://files.catbox.moe/cia4uk.gif");
+
+/**
+ * @name Animated GIF Background
+ * @author You
+ * @version 1.0
+ * @description ثيم ديسكورد بخلفية GIF متحركة
+ */
+
+/* الخلفية المتحركة */
+body {
+    background-image: url("https://files.catbox.moe/cia4uk.gif") !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+/* جعل أغلب خلفيات ديسكورد شفافة */
+.appMount,
+.bg__960e4,
+.app_de4237,
+.layers__160d8,
+.container__133bf,
+.chat__52833,
+.content__99f8c,
+.sidebar_c48ade,
+.guilds_c48ade,
+.panels_c48ade {
+    background: transparent !important;
+}
+
+/* شفافية إضافية للنوافذ */
+.standardSidebarView__23e6b,
+.contentRegion__23e6b,
+.contentRegionScroller__23e6b {
+    background: rgba(0, 0, 0, 0.35) !important;
+    backdrop-filter: blur(6px);
+}
